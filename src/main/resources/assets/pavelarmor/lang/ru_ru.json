@@ -1,0 +1,15 @@
+{
+  "creativetab.pavelarmor.pavelarmor_tab": "Pavel Armor",
+  "item.pavelarmor.armor_guide": "Записки о сторожевом незерите",
+  "item.pavelarmor.armor_guide.tooltip.1": "Улучшай незеритовую броню на кузнечном столе.",
+  "item.pavelarmor.armor_guide.tooltip.2": "Шаблон: незеритовое улучшение. Добавка: звезда Незера.",
+  "item.pavelarmor.armor_guide.tooltip.3": "Каждая часть немного снижает урон от падения, огня и иссушения.",
+  "item.pavelarmor.armor_guide.tooltip.4": "Полный комплект даёт слабую регенерацию, когда здоровье не полное.",
+  "item.pavelarmor.armor_guide.tooltip.5": "Рецепт записки: бумага + чёрный краситель.",
+  "commands.pavelarmor.give_armor.success": "Полный комплект сторожевой незеритовой брони выдан игроку %s.",
+  "commands.pavelarmor.guide.success": "Ты получил записки о сторожевом незерите.",
+  "item.pavelarmor.warden_netherite_helmet": "Сторожевой незеритовый шлем",
+  "item.pavelarmor.warden_netherite_chestplate": "Сторожевой незеритовый нагрудник",
+  "item.pavelarmor.warden_netherite_leggings": "Сторожевые незеритовые поножи",
+  "item.pavelarmor.warden_netherite_boots": "Сторожевые незеритовые ботинки"
+}

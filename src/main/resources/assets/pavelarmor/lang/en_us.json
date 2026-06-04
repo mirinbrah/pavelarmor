@@ -1,0 +1,15 @@
+{
+  "creativetab.pavelarmor.pavelarmor_tab": "Pavel Armor",
+  "item.pavelarmor.armor_guide": "Warden Netherite Notes",
+  "item.pavelarmor.armor_guide.tooltip.1": "Upgrade netherite armor in a smithing table.",
+  "item.pavelarmor.armor_guide.tooltip.2": "Template: Netherite Upgrade. Addition: Nether Star.",
+  "item.pavelarmor.armor_guide.tooltip.3": "Each piece slightly reduces fall, fire, and wither damage.",
+  "item.pavelarmor.armor_guide.tooltip.4": "A full set gives weak regeneration while wounded.",
+  "item.pavelarmor.armor_guide.tooltip.5": "Guide recipe: Paper + Black Dye.",
+  "commands.pavelarmor.give_armor.success": "Gave a full Warden Netherite armor set to %s.",
+  "commands.pavelarmor.guide.success": "Gave you Warden Netherite Notes.",
+  "item.pavelarmor.warden_netherite_helmet": "Warden Netherite Helmet",
+  "item.pavelarmor.warden_netherite_chestplate": "Warden Netherite Chestplate",
+  "item.pavelarmor.warden_netherite_leggings": "Warden Netherite Leggings",
+  "item.pavelarmor.warden_netherite_boots": "Warden Netherite Boots"
+}
